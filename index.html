@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trilha de Governança de Dados e IA</title>
+<meta name="claude:search" content="Trilha de estudo em português sobre Governança de Dados e Governança de IA, desenhada como um mapa topográfico com 15 paradas e uma parada bônus sobre regulação de dados bancários no Chile, Colômbia, Uruguai e Paraguai. Mostra conteúdos, áreas técnicas necessárias, ferramentas resumidas, materiais online e livros, com percursos para quem está migrando e para quem já atua. A pessoa filtra, busca e marca o progresso. Também chamada de roadmap, mapa de estudo ou plano de aprendizagem.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#12303c);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#eaf1ee);--soft:light-dark(#42545d,#a9bcc2);--brown:light-dark(#a8551b,#e0935a);--route:light-dark(#c70f72,#ff6fb3);--line:light-dark(#d5d3bf,#2b414b);--on:light-dark(#fff,#22000f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.55 Overpass,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3{line-height:1.08;font-weight:800;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(27px,3.2vw,38px)}h4{font-size:16.5px;margin-bottom:6px}
+p{max-width:68ch}ul{padding-left:1.15em}li{margin:4px 0}a{color:inherit;text-decoration-color:var(--route);text-underline-offset:3px;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+.s{color:var(--soft);font-size:14.5px}.scroll{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:700px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px}.stack td{border:0!important;padding:3px 0!important}.stack td:nth-child(n+2)::before{content:attr(data-l) ": ";font-weight:600}}
+</style></head><body>
+
+<style>
+#topo{background:var(--sea);padding-bottom:20px}
+.hd{display:grid;grid-template-columns:1.25fr 1fr;gap:16px 48px;align-items:end;margin-bottom:12px}
+#mapa{position:relative;margin-top:10px}#mapa svg{display:block;width:100%;overflow:visible}
+#mapa a{position:absolute;transform:translateX(-50%);text-align:center;text-decoration:none;font-weight:600;line-height:1.15;font-size:15px;text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 4px var(--land),0 0 5px var(--land)}
+#mapa a:hover{text-decoration:underline}
+#mapa b{position:absolute;color:var(--brown);font-weight:800;font-size:15px;white-space:nowrap}
+@media(max-width:760px){.hd{grid-template-columns:1fr}#mapa a{font-size:13px}}
+</style>
+<header class="band" id="topo"><div class="in">
+<div class="hd"><h1>Trilha de Governança de Dados e IA</h1>
+<p>São 15 paradas, do primeiro conceito ao programa de IA governado, e uma bônus (B) para bancos com clientes em outros países. Os <strong>triângulos</strong> marcam pilares técnicos, que dependem de outra área para serem construídos. Toque em uma parada para ir até ela.</p></div>
+<div id="mapa"></div>
+<p class="s">Conteúdo revisado e links testados em 25 de dezembro de 2026.</p>
+</div></header>
+
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:22px}.duo h3{font-size:22px;margin-bottom:8px}.duo p+p,.duo ul{margin-top:10px}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+.stack{width:100%;border-collapse:collapse;margin-top:20px}.stack th{text-align:left;border-bottom:2px solid var(--ink);padding:8px 16px 8px 0}.stack td{vertical-align:top;border-bottom:1px solid var(--line);padding:11px 16px 11px 0}.stack tr{border-bottom:1px solid var(--line)}.stack td:first-child{font-weight:800}
+</style>
+<section class="band" id="percurso"><div class="in">
+<h2>Escolha o seu percurso</h2>
+<div class="duo">
+<div><h3>Estou migrando para a área</h3>
+<p>Siga as paradas na ordem, da 1 à 15. Em cada uma, estude o bloco “Essencial” e produza a entrega antes de avançar. Volte ao “Para aprofundar” em uma segunda passada.</p>
+<p>Nas paradas técnicas, o objetivo é saber pedir, avaliar e conversar com quem constrói. Você não precisa virar engenheiro de dados.</p></div>
+<div><h3>Já atuo com governança</h3>
+<p>Leia o critério “Pode pular se” de cada parada e marque como concluídas as que você já domina. Comece pela primeira em que travar e vá direto ao “Para aprofundar”.</p>
+<p>Se o seu tempo é curto, priorize 2, 6, 10 e toda a fase de IA (11 a 14): é onde o mercado mais mudou desde a última edição do DMBOK.</p></div>
+</div>
+<h3 style="margin-top:38px;font-size:22px">O que você já traz e o que falta</h3>
+<table class="stack" id="origem"><thead><tr><th>Sua origem</th><th>Vantagem que você já tem</th><th>Onde investir primeiro</th></tr></thead><tbody></tbody></table>
+</div></section>
+
+<style>
+#radar{background:var(--sea)}#radar ol{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 44px}
+#radar li{margin:0}#radar h3{font-size:19px;margin-bottom:6px}#radar p+p{margin-top:6px}
+</style>
+<section class="band" id="radar"><div class="in">
+<h2>O que mudou enquanto o DMBOK não muda</h2>
+<p style="margin-top:12px">A segunda edição é de 2017, com revisão em 2024. Estes são os movimentos recentes que ainda não estão no livro e que afetam o que você deve estudar.</p>
+<ol id="rl"></ol></div></section>
+
+<section class="band" id="frameworks"><div class="in">
+<h2>Qual framework usar para quê</h2>
+<p style="margin-top:12px">Nenhum cobre tudo. O DMBOK organiza o vocabulário; os demais medem maturidade, orientam nuvem, privacidade, risco ou IA.</p>
+<table class="stack" id="fw"><thead><tr><th>Referência</th><th>Serve para</th><th>Limite</th><th>Acesso</th></tr></thead><tbody></tbody></table>
+<h3 style="margin-top:38px;font-size:22px">Vocabulário do Gartner que você vai ouvir</h3>
+<div class="duo" id="gart" style="margin-top:14px"></div>
+</div></section>
+
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--land);padding:10px max(5vw,16px)}
+#bar .in{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+#bar input{flex:1 1 200px;min-height:44px;font-size:16px;padding:8px 14px;border:0;border-radius:4px;background:var(--land);color:var(--ink)}
+#bar button{min-height:44px;padding:6px 14px;border:1.5px solid var(--land);background:none;border-radius:4px;cursor:pointer;color:var(--land)}
+#bar button[aria-pressed=true]{background:var(--route);border-color:var(--route);color:var(--on);font-weight:600}
+@media(max-width:760px),(max-height:600px){#bar{position:static}}
+.p{padding:clamp(28px,4vw,52px) max(5vw,16px);border-bottom:1px solid var(--line)}
+.fase{background:var(--sea);padding:26px max(5vw,16px)}.fase p{margin-top:8px}
+.ph{display:grid;grid-template-columns:auto 1fr auto;gap:8px 18px;align-items:center}
+.n{width:52px;height:52px;border-radius:50%;background:var(--route);color:var(--on);display:grid;place-items:center;font-weight:800;font-size:22px;padding-top:3px}
+.n.t{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%);width:62px;height:56px;padding-top:20px;font-size:19px}
+.ph label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;font-weight:600}.ph input{width:24px;height:24px;accent-color:var(--route)}
+.p.ok h3{color:var(--soft)}.ph h3{font-size:clamp(23px,2.6vw,31px)}
+.why{margin:12px 0 22px;font-size:18px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 52px}
+.tec{background:color-mix(in srgb,var(--brown) 13%,var(--land));padding:20px 24px;margin:24px 0}.tec h4{color:var(--brown);font-size:19px}.tec dl{margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 32px}.tec dt{font-weight:800}.tec dd{margin:0}
+.tools{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px 40px;margin:10px 0 28px}.tools li{margin:0;border-top:2px solid var(--ink);padding-top:8px}.tools span{color:var(--soft);font-size:14.5px;display:block}
+.pais{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 52px;margin-top:14px}.pais>div{border-top:3px solid var(--route);padding-top:10px}.pais h4{font-size:24px;font-weight:800;margin:0}.sit{color:var(--brown);font-weight:600;margin-bottom:8px}
+.ent{margin-top:26px;border:2px solid var(--route);padding:16px 20px}.ent p{max-width:none}
+@media(max-width:760px){.g,.pais{grid-template-columns:1fr}.ph{grid-template-columns:auto 1fr}.ph label{grid-column:1/-1}.tec{padding:18px 16px}}
+</style>
+<div id="bar"><div class="in"><input id="q" type="search" placeholder="Buscar tema ou ferramenta" aria-label="Buscar tema ou ferramenta">
+<button id="f-tec" aria-pressed="false">Só técnicas</button><button id="f-fer" aria-pressed="false">Com ferramentas</button><button id="f-pen" aria-pressed="false">Só pendentes</button><span id="cont" role="status"></span></div></div>
+<main id="trilha"></main>
+
+<section class="band" id="atualizar" style="background:var(--sea)"><div class="in">
+<h2>Como não depender do próximo DMBOK</h2>
+<div class="duo">
+<div><h3>Rotina de atualização</h3><ul>
+<li><strong>Toda semana:</strong> uma newsletter ou blog técnico e as notas de versão da ferramenta que sua empresa usa.</li>
+<li><strong>Todo mês:</strong> notícias da ANPD, tramitação do PL 2338, normas dos supervisores dos países onde você atua e versão final do SI RMF 2.0 do NIST.</li>
+<li><strong>A cada trimestre:</strong> releases do Gartner e atualização do seu glossário pessoal de termos.</li>
+<li><strong>Uma vez por ano:</strong> Magic Quadrants de governança de dados e de IA, relatório de benchmark da EDM Association e revisão desta trilha.</li></ul></div>
+<div><h3>Quando não encontrar material online</h3><ul>
+<li><strong>Relatórios do Gartner e da Forrester:</strong> são pagos, mas os fornecedores bem avaliados costumam liberar cópias licenciadas em troca de cadastro. Busque o nome do relatório seguido de “reprint”.</li>
+<li><strong>Normas ISO e ABNT:</strong> compre na <a href="https://www.iso.org/standard/42001">ISO</a> ou na <a href="https://abnt.org.br/">ABNT</a> ou consulte pela biblioteca da empresa ou universidade.</li>
+<li><strong>Livros esgotados ou caros:</strong> bibliotecas universitárias, assinatura da O’Reilly e edições digitais.</li>
+<li><strong>Casos brasileiros:</strong> repositório da Enap, SciELO, SBC OpenLib e dissertações na BDTD (busque “governança de dados” e o setor).</li>
+<li><strong>Dúvida prática:</strong> capítulo brasileiro da DAMA e comunidades abertas do OpenMetadata, DataHub e dbt.</li></ul></div>
+</div></div></section>
+
+<footer class="band"><div class="in"><h2 style="font-size:24px">Fontes das atualizações de 2026</h2><ul id="fontes" style="margin-top:12px;columns:2 320px;column-gap:48px"></ul>
+<p class="s" style="margin-top:18px">Licenças, preços e posições de mercado mudam: confirme no site oficial antes de decidir uma compra. Os trechos sobre leis, inclusive a parada bônus, são material de estudo e não substituem orientação jurídica.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const L=(t,u,n='')=>`<a href="${u}">${t}</a>${n&&'. '+n}`;
+const li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+
+const origem=[
+['TI ou engenharia de dados','Entende de onde o dado vem e como ele quebra','Papéis, políticas e negociação com o negócio (paradas 1, 3 e 10)'],
+['BI ou análise de dados','Conhece as dores de definição e de qualidade','Modelo operacional, catálogo e contratos (3, 4 e 6)'],
+['Área de negócio','Domina o processo e as regras que dão sentido ao dado','SQL básico e noções de arquitetura (1), depois metadados e qualidade (4 e 5)'],
+['Jurídico, privacidade ou compliance','Lê norma, avalia risco e documenta decisões','Como o dado circula na prática (1 e 4) e testes de IA (13)'],
+['Processos, projetos ou auditoria','Sabe desenhar fluxo, responsabilidade e evidência','Qualidade e métricas (5 e 10), depois regulação de IA (12)']];
+$('origem').tBodies[0].innerHTML=origem.map(r=>row(r,['Origem','Vantagem','Onde investir'])).join('');
+function row(r,h){return`<tr>${r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')}</tr>`}
+
+const radar=[
+['DMBOK 3.0 previsto para 2027','O projeto começou em 2025 e deve incluir IA, nuvem e plataformas modernas. Até lá, vale a 2ª edição revisada, que ganhou versão em português do Brasil em 2026.',[['Dataversity','https://www.dataversity.net/data-concepts/what-is-the-data-management-body-of-knowledge-dmbok/'],['Edição em português','https://www.damadmbok.org/translations']]],
+['DCAM na versão 3.1','O modelo da EDM Association (antigo EDM Council) agora tem 8 componentes e reforça IA, nuvem e conhecimento de negócio.',[['Benchmark 2026','https://edmcouncil.org/wp-content/uploads/2026/05/EDMA-Global-Data-Management-Benchmark-Report_2026.pdf']]],
+['Gartner olha para IA e para cultura','Decisões tomadas por agentes e plataformas de governança de IA estão entre as tendências de 2026. Em pesquisa com 223 líderes, resistência cultural pesou mais que orçamento no fracasso das iniciativas (60% contra 40%).',[['Tendências','https://www.gartner.com/en/newsroom/press-releases/2026-06-16-gartner-identifies-the-top-trends-for-data-and-analytics'],['Pesquisa','https://www.gartner.com/en/newsroom/press-releases/2026-09-21-gartner-predicts-60-percent-of-organizations-that-ignore-data-governance-culture-challenges-will-fail-to-govern-ai-successfully-by-2027']]],
+['Purview sai da governança de dados','A Microsoft anunciou em novembro o fim do suporte ao Purview Data Governance em 12/11/2027. O catálogo OneLake, no Fabric, assume. A parte de segurança e conformidade do Purview continua.',[['Anúncio da Microsoft','https://techcommunity.microsoft.com/blog/microsoft-security-blog/a-next-step-in-the-evolution-of-the-microsoft-data-governance-strategy/4572227'],['Guia de transição','https://www.datahubconsulting.co.uk/articles/from-purview-to-the-onelake-catalog/']]],
+['Soda Core deixou de ser open source','A versão 4, de janeiro, passou da licença Apache 2.0 para a Elastic 2.0 e trocou a linguagem SodaCL por contratos de dados. O uso interno segue liberado. Tutoriais antigos usam a sintaxe anterior.',[['Comparação de ferramentas','https://cli.datacontract.com/comparison']]],
+['Brasil ainda sem lei de IA','O PL 2338/2023 ganhou urgência na Câmara em 16/12, mas a votação foi adiada para fevereiro de 2027. Enquanto isso, a LGPD já se aplica, inclusive o art. 20, sobre decisões automatizadas.',[['Adiamento','https://www.sergipenewsoficial.com/noticia/votacao-do-pl-2338-23-sobre-inteligencia-artificial-e-adiada-na-camara-dos-deputados'],['Situação do PL','https://dponet.com.br/blog/marco-legal-da-ia-pl-2338/']]],
+['AI Act europeu com novas datas','As regras para sistemas de alto risco do Anexo III passaram para 02/12/2027, e as do Anexo I para 02/08/2028. As obrigações de transparência já valem desde agosto de 2026.',[['Datas atualizadas','https://www.aiacto.eu/en/blog/digital-omnibus-ai-act-report-2027']]],
+['Governança de IA virou mercado próprio','O Gartner publicou em junho o primeiro Magic Quadrant do tema, com 13 fornecedores. IBM, ServiceNow e Truyo ficaram como líderes.',[['Os 13 fornecedores comparados','https://aihubswiss.org/governance-platforms']]],
+['NIST AI RMF ganha sucessor','Em 09/12, o NIST publicou o rascunho da versão 2.0, que muda de nome para SI RMF (Super Intelligence). Mantém as quatro funções e reforça IA generativa e agentes. Aceita comentários até 08/02/2027, então estude a 1.0 e acompanhe o rascunho.',[['Página do NIST','https://www.nist.gov/itl/ai-risk-management-framework'],['Rascunho 2.0 (PDF)','https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf']]]];
+$('rl').innerHTML=radar.map(r=>`<li><h3>${r[0]}</h3><p>${r[1]}</p><p class="s">Fonte: ${r[2].map(f=>L(...f)).join(', ')}</p></li>`).join('');
+$('fontes').innerHTML=[['DAMA: página do DMBOK','https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/'],['Gartner MQ de governança de D&A, nov/2026 (resumo da Atlan, fornecedora)','https://atlan.com/know/gartner/magic-quadrant-for-data-governance-november-2026/'],['Gartner MQ de MDM, abr/2026 (resumo da AtroCore, fornecedora)','https://www.atrocore.com/en/blog/tools-for-master-data-management'],['AWS: notas de versão do SageMaker Unified Studio','https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/release-notes.html'],['AWS: governança de agentes no re:Invent 2026','https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/'],['Licenças de catálogos open source','https://datatrail.ai/blog/open-source-data-catalog-tools'],['ANPD: balanço regulatório, nov/2026','https://telesintese.com.br/anpd-divulga-balanco-de-seis-anos-e-detalha-19-frentes-de-regulacao-de-dados/'],['AIGP: prova e conteúdo','https://aicompliancevendors.com/guides/ai-governance-certifications'],['CDMP: prova e valores','https://atlan.com/data-governance-certifications/']].map(f=>`<li>${L(...f)}</li>`).join('');
+
+const fw=[
+['DAMA-DMBOK 2','Vocabulário comum e visão das 11 áreas de conhecimento','Diz o que tratar, não como fazer. Pouco sobre IA e nuvem','Livro pago, em português'],
+['DCAM 3.1','Medir maturidade e capacidades, forte no setor financeiro','Avaliação formal exige treinamento e associação','Resumo e benchmark gratuitos'],
+['CDMC','14 controles para dado sensível em nuvem','Foco em nuvem, não cobre o programa inteiro','Site da EDM Association'],
+['Gartner','Tendências, critérios de ferramenta e modelos de atuação','Conteúdo completo é pago e voltado a grandes empresas','Releases gratuitos; relatórios por reprint'],
+['COBIT 2019','Ligar governança de dados à governança de TI e auditoria','Genérico para dados','ISACA, parte gratuita'],
+['ISO/IEC 38505-1','Orientar a alta direção sobre governança de dados','Princípios, sem passo a passo','Norma paga'],
+['DGI Framework','Desenhar um programa simples: regras, pessoas e processos','Antigo, sem IA','Gratuito'],
+['FAIR','Tornar dados encontráveis, acessíveis, interoperáveis e reutilizáveis','Nasceu na ciência aberta','Gratuito'],
+['Data Mesh','Descentralizar por domínio com governança federada','Exige maturidade técnica e organizacional','Artigos gratuitos e livro'],
+['NIST AI RMF 1.0','Organizar risco de IA em Governar, Mapear, Medir e Gerenciar','Voluntário, sem certificação. Versão 2.0 em rascunho, com o nome SI RMF','Gratuito'],
+['ISO/IEC 42001','Sistema de gestão de IA certificável','Exige processo e auditoria','Norma paga'],
+['AI Act (UE)','Classificar IA por risco, com obrigações legais','Vale para quem atua no mercado europeu; influencia o Brasil','Gratuito']];
+$('fw').tBodies[0].innerHTML=fw.map(r=>row(r,['Referência','Serve para','Limite','Acesso'])).join('');
+const gart=[
+['Governança adaptativa','O estilo de controle varia conforme o contexto: rígido para dado regulado, leve para exploração.'],
+['Governança baseada em confiança','Em vez de tratar todo dado como igual, registra origem, qualidade e uso para dizer quanto confiar em cada um.'],
+['Metadados ativos','Metadados que disparam ações, como alertar, classificar ou bloquear, e não só documentam.'],
+['Dados prontos para IA','Dado adequado a um caso de uso específico de IA, com qualidade, contexto e governança comprovados.'],
+['Governança de decisões','Definir quem responde por decisões automatizadas, com quais limites e registros.'],
+['AI TRiSM','Confiança, risco e segurança em IA: inventário, controle de dados e fiscalização durante a execução.'],
+['Política como código','Regras escritas de forma executável, aplicadas pelo sistema de modo contínuo.'],
+['Curadoria com agentes','Agentes de IA sugerem definições, regras e classificações; pessoas aprovam.']];
+$('gart').innerHTML=gart.map(g=>`<p><strong>${g[0]}.</strong> ${g[1]}</p>`).join('');
+
+/* Paradas: t título, c nome curto, f fase, w por quê, e essencial, a aprofundar, tec áreas, seu seu papel, fer ferramentas, on online, lv livros, bus busca, pul pular, ent entrega */
+const EV='https://www.escolavirtual.gov.br/';
+const fases=[['Base','Paradas 1 a 3. Linguagem, referências e pessoas. Sem isso, ferramenta vira cadastro abandonado.'],['Pilares de dados','Paradas 4 a 10. As disciplinas que fazem a governança funcionar no dia a dia.'],['Governança de IA','Paradas 11 a 14. O que muda quando quem consome o dado é um modelo ou um agente.'],['Cume','Parada 15. Juntar tudo em um caso real e, se fizer sentido, certificar.'],['Bônus: atuação regional','Para quem governa dados de um banco ou financeira que atende Chile, Colômbia, Uruguai e Paraguai.']];
+const P=[
+{t:'Fundamentos de dados e de governança',c:'Fundamentos',f:0,w:'Governança define quem decide sobre os dados e com quais regras. Gestão executa. Confundir as duas é o erro mais comum de quem começa.',
+e:['Diferença entre governança, gestão e engenharia de dados','Ciclo de vida: criação, armazenamento, uso, compartilhamento e descarte','Tipos de dado: mestre, referência, transacional, analítico, metadado e não estruturado','Onde o dado mora: banco transacional, data warehouse, data lake e lakehouse','SQL para leitura: SELECT, JOIN, GROUP BY'],
+a:['Governança defensiva (risco, conformidade) e ofensiva (valor, receita)','Efeitos da arquitetura nas decisões de governança','Formatos abertos de tabela, como Iceberg e Delta'],
+on:[L('Governança de Dados, 30h (EV.G/Enap)',EV+'cursos/governanca-de-dados','Gratuito, em português, com certificado'),L('Capacitação em Governança de Dados, 25h (EV.G)',EV+'cursos/capacitacao-em-governanca-de-dados','Gratuito, lançado em 2025'),L('Governança de Dados na Transformação Digital (Enap)','https://repositorio.enap.gov.br/handle/1/7686','Apostila de 2022 em quatro PDFs, com módulo de prática'),L('SQLBolt','https://sqlbolt.com/','Exercícios de SQL no navegador, em inglês')],
+lv:['<em>Governança de Dados</em>, Carlos Barbieri (Alta Books). Melhor porta de entrada em português','<em>Gestão e Governança de Dados</em>, Bergson Lopes Rêgo (Brasport)','<em>Fundamentos de Engenharia de Dados</em>, Joe Reis e Matt Housley. Para entender o lado técnico'],
+bus:'“data governance vs data management”, “ciclo de vida dos dados”',pul:'explica para um diretor, em dois minutos, a diferença entre governança e gestão, e lê uma consulta SQL com JOIN.',ent:'Desenhe em uma página o caminho de um dado que você conhece, da origem ao relatório, com quem mexe nele em cada ponto.'},
+
+{t:'Frameworks além do DMBOK',c:'Frameworks',f:0,w:'Empresas combinam referências. Saber qual peça usar evita implantar um manual inteiro sem necessidade.',
+e:['As 11 áreas do DMBOK e o papel central da governança','O que o DCAM mede e como funciona uma avaliação de capacidade','Princípios FAIR','Como ler um Magic Quadrant: ele compara fornecedores, não diz qual serve para você'],
+a:['CDMC e seus controles para nuvem','ISO/IEC 38505-1 e COBIT 2019 para falar com conselho e auditoria','BCBS 239, referência em bancos para agregação de risco','Data Mesh e governança federada','Montar um framework próprio a partir de vários'],
+on:[L('Página oficial do DMBOK','https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/'),L('Anúncio do DCAM v3','https://edmcouncil.org/announcement/announcing-dcam-v3-meet-the-new-standard-for-your-data/'),L('DGI Data Governance Framework','https://datagovernance.com/the-dgi-data-governance-framework/'),L('Princípios FAIR','https://www.gofair.foundation/fair-principles'),L('Princípios do Data Mesh','https://martinfowler.com/articles/data-mesh-principles.html','Zhamak Dehghani, em inglês')],
+lv:['<em>DAMA-DMBOK, 2ª edição revisada</em>, em português desde 2026 ('+L('ver edição','https://www.damadmbok.org/translations')+'). Use como consulta, não leia de ponta a ponta','<em>Data Governance</em>, John Ladley, 2ª edição. Foco em implantação','<em>Data Mesh</em>, Zhamak Dehghani (O’Reilly)'],
+bus:'“DCAM vs DMBOK”, “federated computational governance”, “BCBS 239 data governance”',pul:'já escolheu ou adaptou um framework e sabe justificar o que deixou de fora.',ent:'Compare três referências da tabela acima para uma empresa real e recomende uma combinação em até uma página.'},
+
+{t:'Modelo operacional, papéis e cultura',c:'Papéis e cultura',f:0,w:'É aqui que a maioria dos programas falha. Papel sem tempo reservado e política sem dono não saem do papel.',
+e:['Papéis: patrocinador, CDO, data owner, data steward, custodiante e conselho','Matriz RACI para decisões sobre dados','Política, padrão, procedimento e diretriz: o que cada um regula','Modelos centralizado, federado e híbrido','Comunicação e letramento em dados'],
+a:['Governança não invasiva: formalizar quem já decide, em vez de criar cargos','Governança adaptativa: níveis de controle por risco','Gestão de mudança, incentivos e metas compartilhadas','Relação entre conselho de dados, comitê de IA e encarregado (DPO)'],
+on:[L('Guia do Programa de Governança de Dados, parte 1 (Governo Digital)','https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/arquivos/guia-pgdados/guia-parte-1_politica-interna-de-governanca-de-dados-_v1-4-2.pdf','Julho de 2026. Traz modelo de política interna, útil também para empresas'),L('Módulo 3, estrutura de apoio à governança (Enap)','https://repositorio.enap.gov.br/handle/1/7686','Papéis e níveis de decisão'),L('O estado da governança de dados em 2026','https://www.dataversity.net/articles/all-in-the-data-the-state-of-data-governance-in-2026/','Coluna de Robert Seiner. O antigo TDAN.com agora publica na Dataversity'),L('Pesquisa do Gartner sobre cultura','https://www.gartner.com/en/newsroom/press-releases/2026-09-21-gartner-predicts-60-percent-of-organizations-that-ignore-data-governance-culture-challenges-will-fail-to-govern-ai-successfully-by-2027')],
+lv:['<em>Non-Invasive Data Governance Unleashed</em>, Robert Seiner. Terceiro livro da série, já inclui IA','<em>Effective Data Governance</em>, Nicola Askham, 2026 ('+L('ver na O’Reilly','https://www.oreilly.com/library/view/effective-data-governance/9781398624184/')+'). Passo a passo de implantação','<em>Humanizing Data Strategy</em>, Tiankai Feng. Lado humano da mudança','<em>Disrupting Data Governance</em>, Laura Madsen'],
+bus:'“data steward RACI template”, “data governance charter example”, “política de governança de dados” + órgão público',pul:'já conduziu um conselho de dados que tomou decisões e as fez cumprir.',ent:'Escreva a RACI de um domínio (clientes, por exemplo) e uma política de uma página com dono, escopo e exceções.'},
+
+{t:'Metadados, catálogo e linhagem',c:'Metadados e catálogo',f:1,w:'O catálogo responde o que existe, o que significa, de onde veio e quem responde. É a fundação técnica dos outros pilares.',
+e:['Metadados de negócio, técnicos, operacionais e sociais','Glossário de negócio e dicionário de dados','Linhagem: rastrear origem e impacto','Classificação e etiquetas','Rotina de curadoria: quem aprova e quando revisa'],
+a:['Metadados ativos e automação','Linhagem por coluna e padrão OpenLineage','Camada semântica, ontologias e grafos de conhecimento como contexto para IA','Conectar catálogo a agentes por MCP','Adoção: medir buscas, uso e termos sem dono'],
+tec:[['Engenharia de dados','Conecta as fontes, extrai metadados e instrumenta a linhagem nos pipelines'],['Plataforma ou nuvem','Hospeda a ferramenta, cuida de login, rede e disponibilidade'],['Arquitetura de dados','Define domínios, padrões de nome e integração entre catálogos']],seu:'modelo de metadados, glossário, critérios de curadoria e adoção.',
+fer:[['OpenMetadata','Open source, com partes em licença própria','Catálogo, glossário, linhagem e testes de qualidade em um só lugar. Stack mais simples, boa para aprender e para times menores.'],['DataHub','Open source (Apache 2.0) ou nuvem paga','Criado no LinkedIn, com muitas integrações e linhagem por coluna. Pede time técnico para operar.'],['AWS Glue Data Catalog','AWS','Catálogo técnico: guarda esquemas e localização das tabelas para Athena, Redshift e outros serviços.'],['Amazon SageMaker Catalog','AWS','Catálogo de negócio construído sobre o DataZone. Publica ativos, aplica glossário e controla pedidos de acesso.'],['Unity Catalog','Databricks, com versão open source','Catálogo e permissões de tabelas, arquivos e modelos do lakehouse.'],['Catálogo OneLake','Microsoft Fabric','Assume o papel do Purview na governança de dados da Microsoft. Planeje a migração se usa o Purview.'],['Atlan, Collibra, Alation e Informatica','Comerciais','Plataformas corporativas com fluxos de aprovação, políticas e integração ampla. Fazem sentido com muitos domínios e áreas.']],
+on:[L('Documentação do OpenMetadata','https://docs.open-metadata.org/','Dá para instalar localmente e praticar'),L('Documentação do DataHub','https://docs.datahub.com/'),L('OpenLineage','https://openlineage.io/','Padrão aberto de linhagem'),L('W3C DCAT 3','https://www.w3.org/TR/vocab-dcat-3/','Vocabulário para catálogos')],
+lv:['<em>The Enterprise Data Catalog</em>, Ole Olesen-Bagneux (O’Reilly)','<em>Fundamentals of Metadata Management</em>, Ole Olesen-Bagneux'],
+bus:'“active metadata”, “business glossary best practices”, “column-level lineage”',pul:'já implantou um catálogo que as áreas usam sem ser cobradas.',ent:'Instale o OpenMetadata com os dados de exemplo e cadastre dez termos de glossário ligados a tabelas, com dono.'},
+
+{t:'Qualidade e observabilidade de dados',c:'Qualidade',f:1,w:'Qualidade é adequação ao uso. Sem uma regra escrita pelo negócio, o teste técnico só confirma que a tabela existe.',
+e:['Dimensões: completude, unicidade, validade, consistência, precisão e atualidade','Perfil dos dados antes de criar regras','Regra de negócio traduzida em teste','Dados críticos: priorizar poucos elementos','Tratamento de incidente e causa raiz'],
+a:['Observabilidade: volume, atualização, esquema, distribuição e linhagem','Níveis de serviço (SLA e SLO) para dados','Testar na origem, antes de propagar o erro','Detecção de anomalias e regras sugeridas por IA, com revisão humana','Custo da má qualidade','Família ISO/IEC 5259: qualidade de dados para análise e aprendizado de máquina'],
+tec:[['Engenharia de dados ou analytics engineering','Programa e executa os testes nos pipelines, e corrige as falhas'],['Times donos dos sistemas de origem','Corrigem o problema onde ele nasce'],['Operação ou SRE de dados','Cuida de alertas, plantão e histórico de incidentes']],seu:'elementos críticos, regras, limites aceitáveis, dono de cada falha e painel de acompanhamento.',
+fer:[['Soda Core','Código disponível (Elastic 2.0) desde a versão 4','Você descreve as regras em YAML, como contratos de dados, e a ferramenta verifica as tabelas. Fácil de ler por quem não programa. O Soda Cloud, pago, soma painel e alertas.'],['Great Expectations (GX Core)','Open source (Apache 2.0)','Biblioteca Python com muitos testes prontos e documentação gerada. Mantida pela Fivetran desde maio de 2026.'],['Testes do dbt','Open source, com nuvem paga','Testes de unicidade, nulos e relacionamento junto da transformação. Natural para quem já usa dbt.'],['AWS Glue Data Quality','AWS','Regras em linguagem própria (DQDL), recomendação automática, perfil de dados e detecção de anomalias.'],['Monte Carlo, Anomalo e Bigeye','Comerciais','Observabilidade com detecção automática de anomalias. Úteis quando há tabelas demais para regra manual.']],
+on:[L('Linguagem de contratos da Soda','https://docs.soda.io/soda-documentation/developer-tools/contract-language-reference','Sintaxe atual, da versão 4'),L('Documentação do Great Expectations','https://docs.greatexpectations.io/'),L('Cursos do dbt','https://learn.getdbt.com/catalog','Comece pelo dbt Fundamentals, gratuito'),L('Guia do Glue Data Quality','https://docs.aws.amazon.com/glue/latest/dg/glue-data-quality.html')],
+lv:['<em>Data Quality Fundamentals</em>, Barr Moses e outros (O’Reilly)','<em>Meeting the Challenges of Data Quality Management</em>, Laura Sebastian-Coleman','<em>Data Quality: The Accuracy Dimension</em>, Jack Olson. Clássico'],
+bus:'“critical data elements”, “data quality rules examples”, “data observability pillars”',pul:'tem regras em produção, com dono, limite e tempo de correção medidos.',ent:'Escolha um conjunto do dados.gov.br, defina oito regras e rode-as no Soda ou no Great Expectations. Registre o que falhou e por quê.'},
+
+{t:'Contratos e produtos de dados',c:'Contratos e produtos',f:1,w:'Contratos levam a governança para dentro do código. Produtos de dados dão dono, público e nível de serviço ao que se entrega.',
+e:['O que é um contrato: esquema, significado, qualidade, dono e SLA','O que diferencia produto de dados de tabela','Domínios de dados e responsabilidade de quem produz','Versionamento e mudança que quebra consumidores'],
+a:['Open Data Contract Standard (ODCS)','Governança computacional federada','Data Mesh e Data Fabric: descentralizar organização ou automatizar integração','Validação de contratos na esteira de CI/CD','Marketplace interno de dados'],
+tec:[['Engenharia de software','Quem produz o dado assume o contrato e avisa mudanças'],['Engenharia de dados','Valida o contrato na esteira e bloqueia quebra'],['Arquitetura de dados','Desenha domínios, padrões e interoperabilidade']],seu:'modelo do contrato, critérios mínimos de um produto e fórum de mudanças.',
+fer:[['Data Contract CLI','Open source (MIT)','Linha de comando que lê um contrato, testa os dados reais contra ele e aponta mudanças incompatíveis.'],['Soda','Código disponível','Desde a versão 4, os contratos são a forma padrão de declarar regras. Usa formato próprio.'],['Contratos do dbt','Open source','Travam nomes e tipos de colunas na construção do modelo. Valem só dentro do projeto dbt.'],['Amazon SageMaker Catalog','AWS','Agrupa ativos em produtos de dados com assinatura e aprovação de acesso.']],
+on:[L('Open Data Contract Standard','https://bitol-io.github.io/open-data-contract-standard/latest/','Especificação aberta, versão 3.2'),L('Data Contract CLI: comparação de ferramentas','https://cli.datacontract.com/comparison'),L('Data Mesh Architecture','https://www.datamesh-architecture.com/','Guia visual gratuito')],
+lv:['<em>Driving Data Quality with Data Contracts</em>, Andrew Jones','<em>Data Contracts</em>, Chad Sanderson e outros (O’Reilly)'],
+bus:'“data contract example yaml”, “data product canvas”',pul:'já tem produtores de dados que assumem contrato e avisam mudanças com antecedência.',ent:'Escreva um contrato ODCS para o conjunto que você testou na parada 5 e descreva o produto em um canvas de uma página.'},
+
+{t:'Dados mestres e de referência',c:'Dados mestres',f:1,w:'Cliente, produto e fornecedor repetidos em vários sistemas geram relatórios que não batem e modelos que erram.',
+e:['Dado mestre, de referência e transacional','Registro único confiável (golden record)','Regras de correspondência, fusão e sobrevivência','Estilos de implantação: registro, consolidação, coexistência e centralizado','Listas padronizadas: CNAE, municípios do IBGE, ISO de países'],
+a:['Resolução de entidades probabilística','MDM multidomínio e baseado em grafos','Papel do MDM como contexto confiável para agentes de IA','Caso de negócio e escolha do primeiro domínio'],
+tec:[['Engenharia de integração','Conecta sistemas de origem e distribui o registro único'],['Administração de ERP e CRM','Ajusta cadastro, validações e processo de criação'],['Ciência ou engenharia de dados','Constrói e calibra o algoritmo de correspondência']],seu:'definição da entidade, regra de sobrevivência, fila de exceções e dono do domínio.',
+fer:[['Splink','Open source','Biblioteca Python de correspondência probabilística, criada no Ministério da Justiça britânico. Ótima para aprender a lógica.'],['Informatica MDM','Comercial (Salesforce)','Um dos mais completos do mercado, para vários domínios e grandes volumes.'],['Reltio','Comercial (SAP)','Nativo em nuvem, modela entidades e relações em grafo.'],['Semarchy, Profisee e Stibo Systems','Comerciais','Também líderes no quadrante do Gartner de 2026. Profisee é próximo do ecossistema Microsoft; Stibo é forte em produto.'],['AWS Entity Resolution','AWS','Serviço que relaciona registros por regra ou aprendizado de máquina, sem ser um MDM completo.']],
+on:[L('Documentação do Splink','https://moj-analytical-services.github.io/splink/','Tutoriais práticos'),L('AWS Entity Resolution','https://aws.amazon.com/entity-resolution/'),L('Classificações oficiais do IBGE (Concla)','https://concla.ibge.gov.br/classificacoes.html','Exemplo real de dado de referência')],
+lv:['<em>Master Data Management</em>, David Loshin. Antigo, ainda sólido nos conceitos','Capítulo de dados mestres e de referência do DMBOK'],
+bus:'“MDM implementation styles”, “survivorship rules”, “entity resolution tutorial”',pul:'já definiu regras de sobrevivência e opera uma fila de exceções.',ent:'Pegue duas listas de clientes fictícias com duplicatas, aplique regras de correspondência e documente quando fundir ou não.'},
+
+{t:'Segurança, acesso, privacidade e LGPD',c:'Privacidade e acesso',f:1,w:'A classificação do dado define quem acessa, por quanto tempo e com qual proteção. É também a ponte mais curta entre dados e IA.',
+e:['LGPD: bases legais, princípios, direitos do titular e papéis','Dado pessoal, sensível, anonimizado e pseudonimizado','Classificação da informação por criticidade','Acesso por papel (RBAC) e menor privilégio','Registro das operações de tratamento e relatório de impacto (RIPD)'],
+a:['Acesso por atributo (ABAC) e por finalidade','Mascaramento e filtro por linha e coluna','Tecnologias de privacidade: privacidade diferencial, dados sintéticos e computação confidencial','Art. 20 da LGPD e decisões automatizadas','Agenda regulatória da ANPD e transferência internacional','Controles do CDMC'],
+tec:[['Segurança da informação','Define controles, cofre de chaves e resposta a incidentes'],['Engenharia de plataforma ou nuvem','Aplica permissões, mascaramento e registros de acesso'],['Privacidade e jurídico','Define base legal, prazo e avaliação de impacto']],seu:'classificação, dono que aprova o acesso, revisão periódica e evidências.',
+fer:[['AWS Lake Formation','AWS','Permissões finas no data lake, por tabela, coluna, linha e célula, com etiquetas.'],['Amazon Macie','AWS','Procura dado pessoal e sensível em arquivos no S3.'],['Microsoft Purview (segurança)','Microsoft','Rótulos de sensibilidade e prevenção de vazamento. Esta parte não foi descontinuada.'],['Presidio','Open source, criado na Microsoft e hoje mantido pela comunidade','Detecta e mascara dado pessoal em texto e imagem. Dá para treinar com CPF por regra própria.'],['Apache Ranger','Open source','Políticas de acesso centralizadas para o ecossistema Hadoop e afins.'],['OneTrust, BigID e Immuta','Comerciais','OneTrust cobre o programa de privacidade; BigID descobre dado sensível; Immuta aplica políticas de acesso.']],
+on:[L('LGPD, texto da lei','https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm'),L('ANPD: guias orientativos','https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/materiais-educativos'),L('Fundamentos da LGPD, 15h (EV.G)',EV+'cursos/fundamentos-da-lei-geral-de-protecao-de-dados-lgpd','Gratuito, em português'),L('Como implementar a LGPD, 25h (EV.G)',EV+'cursos/como-implementar-a-lgpd-bases-mecanismos-e-processos','Gratuito, continuação prática'),L('Presidio','https://presidio.dataprivacystack.org/')],
+lv:['<em>Practical Data Privacy</em>, Katharine Jarmul (O’Reilly). Para o lado técnico','<em>Proteção de Dados Pessoais: a função e os limites do consentimento</em>, Bruno Bioni','Normas ISO/IEC 27001 e 27701'],
+bus:'“ABAC vs RBAC data lake”, “RIPD modelo ANPD”, “data classification policy template”',pul:'já faz revisão de acesso com o dono do dado e consegue provar para uma auditoria.',ent:'Classifique as colunas de uma base fictícia de clientes e escreva a regra de acesso e mascaramento para três perfis.'},
+
+{t:'Ciclo de vida e dados não estruturados',c:'Não estruturados',f:1,w:'Contratos, e-mails, áudios e PDFs alimentam a IA generativa, mas raramente têm dono, prazo ou classificação.',
+e:['Retenção, arquivamento e descarte seguro','Tabela de temporalidade','Inventário de documentos e repositórios','Metadados mínimos para documentos','Dados redundantes, obsoletos e triviais'],
+a:['Preparar documentos para busca com IA (RAG): versão, validade, divisão em trechos e permissões','Herdar a permissão do documento no índice vetorial','Avaliar qualidade de texto, imagem e áudio','Descarte em cópias, backups e índices'],
+tec:[['Infraestrutura ou nuvem','Automatiza retenção e descarte no armazenamento'],['Engenharia de IA','Constrói a extração, os índices e respeita permissões'],['Gestão documental','Define temporalidade e classificação arquivística']],seu:'prazos, fontes autorizadas, versão vigente e responsável por cada coleção.',
+fer:[['Regras de ciclo de vida do Amazon S3','AWS','Movem arquivos para camadas mais baratas ou os excluem após um prazo definido.'],['Microsoft Purview (ciclo de vida)','Microsoft','Rótulos de retenção para e-mails e arquivos do Microsoft 365.'],['Unstructured','Open source, com serviço pago','Extrai texto e metadados de PDF, Word e outros formatos para uso em IA.'],['Apache Tika','Open source','Biblioteca consolidada para identificar tipo e extrair conteúdo de arquivos.']],
+on:[L('Arquivo Nacional: gestão de documentos','https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos','Orientação técnica e regras de eliminação'),L('Ciclo de vida no Amazon S3','https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html'),L('Apache Tika','https://tika.apache.org/')],
+lv:['Capítulo de gestão de documentos e conteúdo do DMBOK','ABNT NBR ISO 15489, gestão de documentos de arquivo','Este tema ainda tem pouco livro dedicado: complemente com relatórios de analistas e documentação de RAG'],
+bus:'“unstructured data governance”, “RAG access control”, “tabela de temporalidade”',pul:'já governa os documentos usados por um assistente de IA, com validade e permissão.',ent:'Escolha uma pasta com 30 documentos e monte o inventário: dono, versão vigente, classificação, prazo e se pode alimentar IA.'},
+
+{t:'Maturidade, métricas e valor',c:'Métricas e valor',f:1,w:'Programa que só reporta número de termos cadastrados perde patrocínio. Ligue cada iniciativa a custo, risco ou receita.',
+e:['Avaliação de maturidade: onde está e aonde precisa chegar','Indicadores de adoção, qualidade, risco e resultado','Priorização por caso de uso','Roteiro de 90 dias e de 12 meses'],
+a:['Infonomics: valorar dado como ativo','Caso de negócio com cenário conservador','Custo de não governar: retrabalho, multa e atraso em projetos de IA','Benchmark com DCAM','Painel executivo com poucos números'],
+on:[L('Benchmark global de gestão de dados 2026 (EDM Association)','https://edmcouncil.org/wp-content/uploads/2026/05/EDMA-Global-Data-Management-Benchmark-Report_2026.pdf','Gratuito, em inglês'),L('Programa Gestão e Qualidade de Ativos de Dados, 136h (EV.G)',EV+'programas/gestao-e-qualidade-de-ativos-de-dados-no-setor-publico','Lançado em maio de 2026 para agentes públicos. Forma curadores de dados em três eixos, um deles de ética em IA')],
+lv:['<em>Infonomics</em>, Douglas Laney. Origem do termo, de um ex-analista do Gartner','<em>Data Governance in the Era of AI</em>, Eryurek e outros (O’Reilly). Segunda edição do <em>Definitive Guide</em>, em versão antecipada desde setembro de 2026'],
+bus:'“data governance KPIs”, “data maturity assessment template”, “data governance business case”',pul:'apresenta resultado financeiro ou de risco do programa para a diretoria.',ent:'Faça uma avaliação de maturidade simples (nota 1 a 5 nas paradas 3 a 9) e proponha três iniciativas com indicador e dono.'},
+
+{t:'IA para quem governa dados',c:'Base de IA',f:2,w:'Você não precisa treinar modelos, mas precisa saber onde o dado entra, onde o risco nasce e o que perguntar ao time.',
+e:['IA preditiva, generativa e agentes: diferenças de risco','Dados de treino, validação e teste','Vieses, vazamento de dados e perda de desempenho (drift)','Alucinação, RAG e engenharia de contexto','O que são dados prontos para IA'],
+a:['Procedência, licença e direito de uso dos dados de treino','Datasheets e model cards','Métricas de equidade e seus conflitos','Qualidade de dados para IA com ISO/IEC 5259','Feature store e versão de conjuntos de dados'],
+tec:[['Ciência de dados','Treina e avalia modelos, explica limitações'],['Engenharia de machine learning (MLOps)','Versiona dados e modelos, publica e monitora'],['Engenharia de dados','Entrega conjuntos rastreáveis e com qualidade medida']],seu:'critérios de aptidão do dado, procedência, finalidade permitida e documentação mínima.',
+fer:[['MLflow','Open source','Registra experimentos, versões de modelos e avaliações. É a fonte natural para o inventário técnico.'],['Amazon SageMaker Model Cards e Clarify','AWS','Documentam o modelo e medem viés e explicabilidade.'],['DVC','Open source','Versiona conjuntos de dados junto do código, permitindo reproduzir um treino.'],['Fairlearn','Open source','Mede e ajuda a reduzir diferenças de resultado entre grupos.']],
+on:[L('Ética em IA, 2h (EV.G)',EV+'cursos/etica-em-ia','Gratuito, em português'),L('Inteligência Artificial Generativa, 2h (EV.G)',EV+'cursos/inteligencia-artificial-generativa','Gratuito, introdução rápida'),L('Elements of AI','https://www.elementsofai.com/','Curso gratuito da Universidade de Helsinque'),L('Model Cards for Model Reporting','https://arxiv.org/abs/1810.03993','Artigo original'),L('Datasheets for Datasets','https://arxiv.org/abs/1803.09010','Artigo original')],
+lv:['<em>AI Engineering</em>, Chip Huyen (O’Reilly). Técnico e atual','<em>Algoritmos de Destruição em Massa</em>, Cathy O’Neil. Leitura leve sobre impacto social'],
+bus:'“AI-ready data”, “training data provenance”, “model card template”',pul:'consegue questionar um cientista de dados sobre viés, drift e procedência.',ent:'Escreva o datasheet de um conjunto público e diga para quais usos de IA ele serve e para quais não serve.'},
+
+{t:'Regulação e frameworks de IA',c:'Regulação de IA',f:2,w:'As referências convergem em inventário, classificação de risco, responsáveis, documentação e supervisão humana. Comece pelo que é comum.',
+e:['NIST AI RMF: Governar, Mapear, Medir e Gerenciar, e o rascunho do sucessor, SI RMF 2.0','ISO/IEC 42001 e a lógica de sistema de gestão','Princípios de IA da OCDE','AI Act: risco inaceitável, alto, de transparência e mínimo','Brasil: LGPD, ANPD e andamento do PL 2338/2023'],
+a:['Perfil de IA generativa do NIST (AI 600-1)','ISO/IEC 23894 (risco) e 42005 (avaliação de impacto)','Mapear controles uma vez e atender várias normas','Regras setoriais: financeiro, saúde e setor público','Propriedade intelectual e contratos com fornecedores de IA'],
+on:[L('NIST AI RMF','https://www.nist.gov/itl/ai-risk-management-framework','Versão 1.0, playbook e rascunho da 2.0, gratuitos'),L('Guia Unificado de IA para o Setor Público','https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico-1/GuIA','2026, em português. Ciclo de vida da IA em sete etapas'),L('IA no Poder Executivo Federal (NIC.br)','https://www.nic.br/media/docs/publicacoes/6/pt-br/20260429153057/psi_a18_n1_governanca-dados-e-IA.pdf','Abril de 2026. Governança e capacitação'),L('AI Act comentado','https://artificialintelligenceact.eu/','Texto e resumos. Confira as datas revisadas em 2026'),L('Princípios de IA da OCDE','https://oecd.ai/en/ai-principles'),L('Parecer do PL 2338 na Câmara, 16/12/2026','https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=Tramitacao-430-PL-2338-2023','Preliminar, ainda não votado'),L('ANPD','https://www.gov.br/anpd/pt-br','Acompanhe a regulamentação do art. 20')],
+lv:[L('Norma ISO/IEC 42001','https://www.iso.org/standard/42001','Compra na ISO ou na ABNT'),'<em>Inteligência Artificial e Direito</em>, coletânea organizada por Ana Frazão e Caitlin Mulholland (RT)'],
+bus:'“NIST AI RMF ISO 42001 crosswalk”, “AI Act high-risk classification”, “marco legal da IA” + mês atual',pul:'já classificou os sistemas de IA da empresa por risco e sabe qual norma se aplica a cada um.',ent:'Classifique cinco usos de IA (triagem de currículo, chatbot, crédito, resumo de reunião, previsão de demanda) por risco, com justificativa.'},
+
+{t:'Operar a governança de IA',c:'Operação de IA',f:2,w:'A política só existe quando há inventário, critério de aprovação, teste e alguém que recebe o alerta.',
+e:['Inventário de sistemas de IA, inclusive os contratados e os usados sem aviso','Fluxo de entrada: triagem, avaliação, aprovação e revisão','Avaliação de impacto algorítmico','Política de uso aceitável de IA generativa','Supervisão humana com poder real de intervir'],
+a:['Avaliação de LLM: conjunto de teste, juiz automático e revisão humana','Monitorar drift, qualidade, custo e incidentes','Testes adversariais (red teaming)','Risco de terceiros e cláusulas contratuais','Integrar inventário de IA ao catálogo de dados'],
+tec:[['MLOps e engenharia de IA','Automatiza avaliações, monitora e reverte versões'],['Segurança da informação','Testa ataques, vazamento e abuso'],['Risco, jurídico e auditoria','Aprovam risco residual e verificam evidências']],seu:'inventário, critérios de aprovação, trilha de evidências e pauta do comitê.',
+fer:[['IBM watsonx.governance','Comercial','Inventário, avaliação e monitoramento de modelos, com controles ligados a AI Act, NIST e ISO 42001. Governa também modelos de outros fornecedores.'],['Credo AI','Comercial','Especialista em transformar regulação em requisitos e evidências por caso de uso.'],['OneTrust AI Governance','Comercial','Bom caminho para quem já usa OneTrust em privacidade.'],['ServiceNow AI Control Tower','Comercial','Visão central de IA e agentes ligada aos fluxos de TI e risco.'],['Evidently','Open source, com nuvem paga','Relatórios e testes de drift, qualidade de dados e respostas de LLM. Bom para praticar.'],['Amazon Bedrock Guardrails','AWS','Filtra entrada e saída: temas proibidos, dado pessoal e conteúdo nocivo.']],
+on:[L('Playbook do NIST AI RMF','https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook','Ações sugeridas por função'),L('AI Risk Repository (MIT)','https://airisk.mit.edu/','Atualizado em dezembro de 2026. Base de riscos para montar sua matriz'),L('Documentação do Evidently','https://docs.evidentlyai.com/'),L('AI Incident Database','https://incidentdatabase.ai/','Casos reais para discutir em comitê')],
+lv:['<em>AI Governance in Practice</em>, Hemang Doshi, 2026 ('+L('ver na O’Reilly','https://www.oreilly.com/library/view/ai-governance-in/9781807300814/')+'). Cobre ISO 42001, NIST, OCDE e AI Act','<em>Humanizing AI Strategy</em>, Tiankai Feng','Relatório completo do Magic Quadrant de plataformas de governança de IA (Gartner), via reprint de fornecedor'],
+bus:'“AI intake form template”, “algorithmic impact assessment”, “LLM evaluation framework”',pul:'tem inventário completo e já barrou ou alterou um projeto de IA com base nele.',ent:'Monte uma ficha de inventário e um fluxo de aprovação com três níveis de risco. Teste com dois casos da parada 12.'},
+
+{t:'Agentes e políticas como código',c:'Agentes',f:2,w:'Agentes acessam sistemas e executam ações. O controle precisa agir durante a execução, porque a revisão trimestral chega tarde.',
+e:['O que um agente faz além de responder: ferramentas, memória e autonomia','Identidade própria e menor privilégio para cada agente','Níveis de autonomia e quando exigir aprovação humana','Registro de ações para auditoria'],
+a:['Governança de decisões: limite, responsável e reversão','Protocolo MCP e registro de ferramentas permitidas','Riscos da OWASP: injeção de prompt e permissão excessiva','Política como código com OPA/Rego e Cedar','Agentes fazendo curadoria de dados, com aprovação de pessoas'],
+tec:[['Engenharia de IA','Constrói o agente e o conecta por um ponto de controle'],['Segurança e gestão de identidades','Emite identidade, restringe acesso e monitora'],['Engenharia de plataforma','Escreve, testa e publica as políticas executáveis']],seu:'ações permitidas, dados liberados, limiar de aprovação e dono de cada agente.',
+fer:[['Amazon Bedrock AgentCore','AWS','Identidade, gateway, políticas em Cedar e observabilidade para agentes. A política avalia a chamada antes de liberar a ferramenta.'],['Open Policy Agent','Open source','Motor genérico: você escreve a regra em Rego e qualquer sistema consulta se pode ou não.'],['Langfuse','Open source, com nuvem paga','Rastreia cada passo do agente, com custo e avaliação. Ajuda a formar trilha de auditoria.'],['Microsoft Purview DSPM','Microsoft','Inventaria apps e agentes de IA e aponta exposição de dado sensível.']],
+on:[L('OWASP Top 10 para aplicações com agentes, 2026','https://genai.owasp.org/top-10-for-agentic-applications-2026/'),L('OWASP Top 10 para LLM, 2026','https://genai.owasp.org/top-10-for-llm-applications-2026/'),L('Governança de agentes nas empresas','https://www.dataversity.net/articles/agentic-ai-governance-enterprise-autonomous-systems/','Dataversity, setembro de 2026'),L('Controle de ferramentas de agentes na AWS','https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-tool-access-with-amazon-bedrock-agentcore-gateway/'),L('Documentação do Open Policy Agent','https://www.openpolicyagent.org/docs'),L('Model Context Protocol','https://modelcontextprotocol.io/')],
+lv:['<em>AI Agent Governance</em>, Kesha Williams (O’Reilly, 2026). Voltado a engenharia','O tema muda rápido: confirme sempre com OWASP, NIST e documentação dos fornecedores','Pesquisa do Gartner sobre governança de decisões e AI TRiSM, via reprint ou assinatura'],
+bus:'“agentic AI governance”, “decision governance”, “policy as code data access”',pul:'já definiu limites de ação para agentes em produção e consegue auditar o que fizeram.',ent:'Defina a ficha de controle de um agente que atualiza cadastros: o que lê, o que altera, o que exige aprovação e como desfazer.'},
+
+{t:'Projeto integrador e certificação',c:'Projeto final',f:3,w:'Um caso completo vale mais em entrevista do que uma lista de cursos. Para quem já atua, ele vira a proposta do próximo ciclo.',
+e:['Escolha um domínio e junte as entregas: caminho do dado, RACI, glossário, regras, contrato e classificação','Adicione um caso de IA que use esse domínio, com ficha de inventário e risco','Apresente em dez minutos para alguém de fora da área'],
+a:['Simule um conselho de dados decidindo um conflito real','Monte o roteiro de 12 meses com orçamento e indicadores','Publique o caso com dados fictícios'],
+on:[L('CDMP','https://cdmp.info/','Certificação da DAMA. A prova de fundamentos tem 100 questões e permite consulta ao DMBOK; custa em torno de US$ 311 online'),L('AIGP','https://iapp.org/certify/aigp/','Certificação de governança de IA da IAPP. US$ 649 para membros e US$ 799 para os demais; conteúdo 2.1 desde fevereiro de 2026'),L('Treinamentos DCAM e CDMC','https://edmcouncil.org/training','Pagos, úteis no setor financeiro'),L('Portal Brasileiro de Dados Abertos','https://dados.gov.br/','Bases para o projeto')],
+lv:['<em>CDMP Fundamentals Exam Questions on DMBOK2</em>, 3ª edição. Questões para treino, em inglês','Ordem sugerida: CDMP para quem fica em dados, AIGP para quem vai a IA, privacidade ou risco'],
+bus:'“CDMP study guide”, “AIGP body of knowledge 2.1”',pul:'já tem um caso documentado que mostra problema, decisão e resultado.',ent:'Um dossiê de até dez páginas ou uma apresentação com o antes, as decisões, os controles e o que você faria a seguir.'},
+
+{b:1,t:'Regulação de dados bancários em quatro países',c:'Bônus: 4 países',f:4,w:'Sim, precisa de atenção. Cada país combina três camadas: lei de proteção de dados, sigilo bancário e regras do supervisor financeiro. O jurídico interpreta a lei; a governança transforma a exigência em classificação, prazo, controle e evidência.',
+html:`<h4 style="font-size:20px">O que vale em cada país</h4><div class="pais">${[
+['Chile','Lei nova começa em 15/10/2027',[
+'<strong>Dados pessoais:</strong> a Ley 19.628 segue valendo. A Ley 21.719, que cria uma agência e multas de até 20.000 UTM, foi adiada em novembro de 2026.',
+'<strong>Sigilo:</strong> art. 154 da Ley General de Bancos. Alcança também dados enviados para fora do país.',
+'<strong>Supervisor (CMF):</strong> a RAN 20-10 pede critérios de classificação e inventário de ativos de informação sempre atualizado. A RAN 20-7 trata de terceiros, nuvem e processamento no exterior, com mudança em consulta desde abril de 2026.',
+'<strong>Finanças abertas:</strong> a NCG 514 começa em 03/07/2027, por etapas.']],
+['Colômbia','Várias regras já em vigor',[
+'<strong>Dados pessoais:</strong> Ley 1581 de 2012 no geral e Ley 1266 de 2008 para dado financeiro e de crédito. Exige registro de bases na SIC. Há uma reforma no Congresso (PL 282 de 2026).',
+'<strong>Fraude de identidade:</strong> a Ley 2573 vale desde 19/11/2026. O banco precisa guardar e apresentar os documentos usados na aprovação do crédito.',
+'<strong>Supervisor (SFC):</strong> regras de nuvem (Circular 005 de 2019) pedem criptografia, dado como propriedade do banco e aviso com o local de processamento. A Circular 007 de 2018 cobre cibersegurança.',
+'<strong>Finanças abertas:</strong> obrigatórias pelo Decreto 368 de 2026. O prazo de cada banco conta a partir dos padrões da SFC.']],
+['Uruguai','Regime maduro, já em vigor',[
+'<strong>Dados pessoais:</strong> Ley 18.331 e Decreto 64/020. Bases registradas na URCDP, aviso de incidente em 72 horas e encarregado obrigatório acima de 35 mil pessoas.',
+'<strong>Sigilo:</strong> art. 25 do Decreto-Ley 15.322.',
+'<strong>Supervisor (BCU):</strong> terceirizar com fornecedor no exterior exige autorização expressa. Em regra, uma cópia de segurança fica fisicamente no Uruguai (arts. 35.1 a 35.3 da RNRCSF).',
+'<strong>Transferência:</strong> a Resolução 8/2026 recomenda as cláusulas do Conselho da Europa.']],
+['Paraguai','Lei geral começa em 27/11/2027',[
+'<strong>Dados pessoais:</strong> a Ley 7593 de 2025 é a primeira lei geral e ainda não é exigível.',
+'<strong>Dado de crédito:</strong> a Ley 6534 de 2020 já vale. Dado negativo fica em regra até 5 anos, contados da inadimplência, com exceções.',
+'<strong>Sigilo:</strong> art. 84 da Ley 861/96, alterada pela Ley 5787/2016. Informar operação de cliente pede autorização escrita ou exceção legal.',
+'<strong>Supervisor (BCP):</strong> a Resolução 10 de 2022 pede comunicar o uso de nuvem 30 dias úteis antes, com o local de processamento.']]
+].map(p=>`<div><h4>${p[0]}</h4><p class="sit">${p[1]}</p>${li(p[2])}</div>`).join('')}</div>
+<h4 style="font-size:20px;margin-top:34px">O que isso vira no seu trabalho</h4>
+<table class="stack"><thead><tr><th>Tema</th><th>O que muda entre os países</th><th>O que a governança entrega</th></tr></thead><tbody>${[
+['Onde o dado fica','Uruguai pede autorização e, em regra, cópia local. Colômbia e Paraguai pedem aviso prévio. No Chile, a diretoria avalia o risco','Mapa de fluxos com país do titular, local de processamento e fornecedor'],
+['Sigilo bancário','Existe à parte da lei de dados. Ter base legal para tratar não autoriza compartilhar','Etiqueta “sigilo bancário” separada de “dado pessoal” no catálogo'],
+['Retenção de crédito','Uruguai: 5 anos, renovável uma vez. Paraguai: até 5 anos para dado negativo. Colômbia e Chile: regra própria, a confirmar com o jurídico local','Tabela de prazos por país e regra de descarte automática'],
+['Incidentes','Uruguai fixa 72 horas para avisar a autoridade. Os supervisores financeiros têm canais e prazos próprios','Contato, prazo e modelo de aviso por país'],
+['Consentimento e finanças abertas','Colômbia exige autorização com destinatário, dado, finalidade e duração. O Chile começa em 2027','Registro de consentimento rastreável até a tabela'],
+['IA em crédito e fraude','Nenhum dos quatro tem lei de IA em vigor. A SIC colombiana já tem diretrizes (Circular 002 de 2024) e o Chile discute um projeto no Senado','País e base legal na ficha de inventário da parada 13']
+].map(x=>row(x,['Tema','O que muda','Entrega'])).join('')}</tbody></table>
+<div class="g" style="margin-top:30px"><div><h4>Se os dados passam pelo Brasil</h4><p>A LGPD também entra na conta. Para enviar dados a esses quatro países, a ANPD ainda não reconheceu nenhum como adequado (só a União Europeia), então o caminho usual são as cláusulas-padrão da Resolução 19/2024. No sentido contrário, vale a regra do país de origem. A Colômbia propôs em maio de 2026 incluir o Brasil na lista de países adequados; confirme se já foi aprovado.</p></div>
+<div><h4>Datas para o seu roteiro</h4>${li(['<strong>Já em vigor:</strong> Uruguai, Colômbia, regras de crédito e nuvem do Paraguai e normas da CMF','<strong>03/07/2027:</strong> início das finanças abertas no Chile','<strong>15/10/2027:</strong> Ley 21.719 no Chile','<strong>27/11/2027:</strong> Ley 7593 no Paraguai'])}</div></div><div style="height:26px"></div>`,
+e:['Separar as três camadas: dado pessoal, sigilo bancário e norma do supervisor','Saber quem fiscaliza em cada país: CMF, SFC e SIC, BCU e URCDP, BCP','Classificar o dado pelo país do titular, e não só pelo sistema','Reconhecer uma transferência internacional, inclusive acesso remoto e backup'],
+a:['Adotar o critério mais rígido como padrão do grupo e registrar exceções locais','Políticas regionais com anexo por país','Contratos com nuvem: propriedade do dado, auditoria do supervisor, saída e exclusão','Agregação de dados de risco entre países, com BCBS 239 como referência','Monitorar mudança normativa com dono e prazo por país'],
+tec:[['Jurídico e compliance de cada país','Confirma a regra aplicável, o prazo e a exceção'],['Arquitetura e plataforma de nuvem','Define região, criptografia, cópia local e segregação por país'],['Segurança da informação','Cuida de incidentes, acesso e evidência para o supervisor'],['Engenharia de dados','Aplica etiqueta de país, filtro por linha e descarte automático']],seu:'matriz regulatória, classificação por país, mapa de fluxos e evidências para auditoria.',
+fer:[['AWS Lake Formation','AWS','Etiquetas de país e de sigilo podem virar filtro de linha e coluna, para que cada operação veja só os seus clientes.'],['Catálogo de dados (OpenMetadata, DataHub ou o que você usa)','Open source ou comercial','Guarda país do titular, base legal, prazo e sigilo como campos obrigatórios. É onde a matriz regulatória encontra a tabela.'],['OneTrust','Comercial','Reúne registro de tratamentos, transferências e avaliações de impacto por jurisdição.']],
+on:[L('Chile: adiamento da Ley 21.719','https://www.diarioconstitucional.cl/estudios-juridicos/alerta-legal-nueva-ley-de-proteccion-de-datos-personales-se-posterga-al-15-de-octubre-de-2027'),L('Chile: RAN 20-10 da CMF','https://www.cmfchile.cl/portal/normativa/624/articles-29310_doc_pdf.pdf','Texto oficial'),L('Chile: proposta para a RAN 20-7','https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2026040763&seq=1','Explica a regra atual e a mudança'),L('Chile: calendário das finanças abertas','https://openfinance.institute/noticias/sistema-de-finanzas-abiertas-chile-guia'),L('Colômbia: Decreto 368 de 2026','https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=275576','Texto oficial'),L('Colômbia: Ley 2573 explicada','https://sidn.ramajudicial.gov.co/SIDN/DOCTRINA/TEXTOS_COMPLETOS/infografias/Leyes/2026/Ley_2573_2026/Ley_2573_2026.html','Material do Judiciário'),L('Colômbia: regras de nuvem da SFC','https://normativa.colpensiones.gov.co/colpens/docs/circular_superfinanciera_0005_2019.htm','Circular 005 de 2019'),L('Colômbia: IA e dados pessoais','https://www.insoftar.com/blog/tu-empresa-usa-ia-con-datos-personales-lo-que-exige-hoy-la-ley-1581-y-la-circular-002-de-2024-de-la-sic','Resumo da Circular 002 da SIC'),L('Uruguai: guia geral da URCDP','https://www.gub.uy/unidad-reguladora-control-datos-personales/sites/unidad-reguladora-control-datos-personales/files/documentos/publicaciones/Guia%20Protecci%C3%B3n%20de%20Datos%20Personales.pdf','Bom ponto de partida'),L('Uruguai: normas do BCU (RNRCSF)','https://www.bcu.gub.uy/Acerca-de-BCU/Normativa/Documents/Reordenamiento%20de%20la%20Recopilaci%C3%B3n/Sistema%20Financiero/RNRCSF.pdf','Documento longo: vá aos arts. 35.1 a 35.3'),L('Uruguai: transferências internacionais','https://www.gub.uy/unidad-reguladora-control-datos-personales/tematica/transferencia'),L('Paraguai: o que muda com a Ley 7593','https://www.abc.com.py/economia/2026/10/25/proteccion-de-datos-en-paraguay-que-cambiara-para-las-personas-y-las-empresas/'),L('Paraguai: regulamento de nuvem do BCP','https://www.bcp.gov.py/documents/20117/0/Resolucion+10+acta+43+fecha+28-07-22+uso+de+la+nube.pdf/fda42407-22ba-ddf8-d9ed-f8b11f276c78?t=1743513505343','Texto oficial'),L('Paraguai: regras de dado de crédito','https://www.vouga.com.py/en/reglamento-de-buros-de-informacion-crediticia-bic-y-proteccion-de-la-informacion-crediticia/'),L('Brasil: transferência internacional na ANPD','https://www.gov.br/anpd/pt-br/assuntos/assuntos-internacionais/transferencia-internacional-de-dados')],
+lv:['Parecer ou matriz regulatória de escritório local. É o material mais confiável para decidir, porque prazos e exceções mudam','BCBS 239, do Comitê de Basileia. Gratuito no site do BIS','Boletins das associações de bancos de cada país: ABIF (Chile), Asobancaria (Colômbia), ABPU (Uruguai) e Asoban (Paraguai)'],
+bus:'“externalización de servicios” + país, “secreto bancario” + país, “transferencia internacional de datos” + país',pul:'já mantém uma matriz regulatória por país, revisada pelo jurídico local e ligada ao catálogo.',ent:'Monte a matriz dos quatro países para um único domínio, clientes, com as colunas: norma, exigência, prazo, dono, controle e evidência. Valide com o jurídico local antes de usar.'}];
+
+const K='trilha-gov-feitas';let feitas=[];try{feitas=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+$('trilha').innerHTML=P.map((p,i)=>{const n=i+1,novo=!i||P[i-1].f!==p.f;return(novo?`<div class="fase" data-f="${p.f}"><div class="in"><h2>${fases[p.f][0]}</h2><p>${fases[p.f][1]}</p></div></div>`:'')+
+`<section class="p" id="parada-${n}"><div class="in"><div class="ph"><span class="n ${p.tec?'t':''}">${p.b?'B':n}</span><h3>${p.t}</h3><label><input type="checkbox" id="ok-${n}">Concluída</label></div>
+<p class="why">${p.w}</p>
+${p.html||''}
+<div class="g"><div><h4>Essencial</h4>${li(p.e)}</div><div><h4>Para aprofundar</h4>${li(p.a)}</div></div>
+${p.tec?`<div class="tec"><h4>Pilar técnico: quem precisa construir</h4><dl>${p.tec.map(t=>`<div><dt>${t[0]}</dt><dd>${t[1]}</dd></div>`).join('')}</dl><p style="margin-top:14px"><strong>O que cabe à governança:</strong> ${p.seu}</p></div>`:'<div style="height:24px"></div>'}
+${p.fer?`<h4>Ferramentas de mercado</h4><ul class="tools">${p.fer.map(t=>`<li><strong>${t[0]}</strong><span>${t[1]}</span>${t[2]}</li>`).join('')}</ul>`:''}
+<div class="g"><div><h4>Materiais online</h4>${li(p.on)}</div><div><h4>Livros, normas e material pago</h4>${li(p.lv)}<p class="s" style="margin-top:8px">Para pesquisar mais: ${p.bus}</p></div></div>
+<div class="ent"><p><strong>Entrega:</strong> ${p.ent}</p><p style="margin-top:8px"><strong>Pode pular se</strong> você ${p.pul}</p></div>
+</div></section>`}).join('');
+
+const fil={tec:0,fer:0,pen:0},norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const txt=P.map((p,i)=>norm($('parada-'+(i+1)).textContent));
+function aplica(){const q=norm($('q').value.trim());let v=0;const fs=new Set;
+P.forEach((p,i)=>{const s=(!q||txt[i].includes(q))&&(!fil.tec||p.tec)&&(!fil.fer||p.fer)&&(!fil.pen||!feitas.includes(i+1));const el=$('parada-'+(i+1));el.hidden=!s;el.classList.toggle('ok',feitas.includes(i+1));$('ok-'+(i+1)).checked=feitas.includes(i+1);if(s){v++;fs.add(p.f)}});
+document.querySelectorAll('.fase').forEach(e=>e.hidden=!fs.has(+e.dataset.f));
+const f=q||fil.tec||fil.fer||fil.pen;$('cont').textContent=f?(v?`${v} de ${P.length} paradas`:'Nenhuma parada encontrada'):`${feitas.filter(x=>x<16).length} de 15 concluídas${feitas.includes(16)?' + bônus':''}`;}
+$('q').addEventListener('input',aplica);
+for(const k in fil)$('f-'+k).addEventListener('click',e=>{fil[k]^=1;e.currentTarget.setAttribute('aria-pressed',!!fil[k]);aplica()});
+$('trilha').addEventListener('change',e=>{if(!e.target.id.startsWith('ok-'))return;const n=+e.target.id.slice(3);feitas=feitas.filter(x=>x!==n);if(e.target.checked)feitas.push(n);try{localStorage.setItem(K,JSON.stringify(feitas))}catch(x){}aplica();mapa()});
+
+const blob=(cx,cy,rx,ry,s)=>{let d='';const N=60;for(let i=0;i<=N;i++){const a=i/N*Math.PI*2,k=1+.025*Math.sin(3*a+s)+.02*Math.sin(5*a+s*2),c=Math.cos(a),z=Math.sin(a),e=rx>ry*.6?.62:.5;d+=(i?'L':'M')+(cx+rx*k*Math.sign(c)*Math.abs(c)**e).toFixed(1)+' '+(cy+ry*k*Math.sign(z)*Math.abs(z)**e).toFixed(1)}return d+'Z'};
+let lw=0;
+function mapa(){const m=$('mapa'),w=m.clientWidth,col=w>820?5:3,rows=15/col,rh=w>820?142:118,h=rows*rh+50,H=h+118,pad=w>820?.12:.17;
+const pt=P.map((p,i)=>{if(p.b)return[w-Math.max(112,w*pad),h+52];const r=Math.floor(i/col),c=i%col,x=r%2?col-1-c:c;return[w*pad+x*(w*(1-2*pad))/(col-1),50+r*rh+(c%2?16:0)]});
+let d=`M${pt[0]}`;for(let i=1;i<15;i++){const a=pt[i-1],b=pt[i];if(Math.abs(a[0]-b[0])<2){const s=Math.floor(i/col)%2?1:-1,o=s*w*pad*.75;d+=`C${a[0]+o} ${a[1]+10} ${b[0]+o} ${b[1]-10} ${b}`}else{const mx=(a[0]+b[0])/2;d+=`C${mx} ${a[1]} ${mx} ${b[1]} ${b}`}}
+const z0=pt[14],z1=pt[15];const pk=[[.27,.33,.17,.2,1],[.7,.55,.2,.22,3],[.35,.8,.15,.13,5]];
+m.innerHTML=`<svg height="${H}" aria-hidden="true"><path d="${blob(w/2,h/2,w*.5,h*.5,2)}" fill="var(--land)" stroke="var(--brown)" stroke-width="1.5"/>${pk.map(k=>[1,.72,.45,.2].map(z=>`<path d="${blob(w*k[0],h*k[1],w*k[2]*z,h*k[3]*z,k[4]+z)}" fill="none" stroke="var(--brown)" opacity=".28"/>`).join('')).join('')}<path d="${d}" fill="none" stroke="var(--route)" stroke-width="4" stroke-dasharray="11 7"/><path d="${blob(z1[0],z1[1]+14,Math.min(108,w*.27),50,4)}" fill="var(--land)" stroke="var(--brown)" stroke-width="1.5"/><path d="M${z0[0]+18} ${z0[1]+6}C${z0[0]+66} ${z0[1]+30} ${z1[0]+66} ${z1[1]-40} ${z1[0]+18} ${z1[1]}" fill="none" stroke="var(--brown)" stroke-width="3" stroke-dasharray="3 6"/>${pt.map((q,i)=>{const ok=feitas.includes(i+1),[x,y]=q,F=ok?'var(--route)':'var(--land)';return(P[i].tec?`<path d="M${x} ${y-21}L${x+22} ${y+16}H${x-22}Z" fill="${F}" stroke="var(--route)" stroke-width="3" stroke-linejoin="round"/>`:`<circle cx="${x}" cy="${y}" r="17" fill="${F}" stroke="var(--route)" stroke-width="3"/>`)+`<text x="${x}" y="${y+(P[i].tec?11:6)}" text-anchor="middle" font-weight="800" font-size="${P[i].tec?14:16}" fill="${ok?'var(--on)':'var(--ink)'}">${P[i].b?'B':i+1}</text>`}).join('')}</svg>`+
+pt.map((q,i)=>`<a href="#parada-${i+1}" style="left:${q[0]}px;top:${q[1]-22}px;padding-top:46px;width:${Math.min(150,w/col-8)}px">${P[i].c}</a>`).join('');}
+new ResizeObserver(()=>{const w=$('mapa').clientWidth;if(w!==lw){lw=w;mapa()}}).observe($('mapa'));
+$('mapa').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&$(a.hash.slice(1)).hidden){$('q').value='';for(const k in fil){fil[k]=0;$('f-'+k).setAttribute('aria-pressed',false)}aplica()}});
+const go=()=>{const e=/^#parada-\d+$/.test(location.hash)&&$(location.hash.slice(1));if(e)e.scrollIntoView()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value,fil}));
+const ini=d=>{if(d?.fil){$('q').value=d.q||'';Object.assign(fil,d.fil);for(const k in fil)$('f-'+k).setAttribute('aria-pressed',!!fil[k])}aplica();go()};
+hot?.ready?hot.ready(ini):ini(hot?.data);
+}
+</script>
+</body></html>
